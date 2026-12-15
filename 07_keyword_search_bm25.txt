@@ -1,2 +1,0 @@
-Keyword Search and BM25
-Keyword search finds documents that contain the words in the query. BM25 is the standard ranking function. It scores a document higher when it contains the query terms often, but with diminishing returns, and it gives more weight to rare terms through inverse document frequency. It also normalises for document length. BM25 is very good at exact matches such as product codes, error numbers and technical names, but it cannot match different words with the same meaning. Many search engines, including Elasticsearch, use BM25 by default.
