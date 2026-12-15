@@ -1,0 +1,102 @@
+[
+  {
+    "source": "01_supervised_learning.txt",
+    "chunk_id": 0,
+    "text": "Supervised Learning\nSupervised learning trains a model on labelled examples. Each training example has an input and the correct output, called the label. The model learns a mapping from inputs to outputs so that it can predict labels for new data. Two main tasks exist: classification, where the label is a category such as spam or not spam, and regression, where the label is a number such as a house price."
+  },
+  {
+    "source": "01_supervised_learning.txt",
+    "chunk_id": 1,
+    "text": "ategory such as spam or not spam, and regression, where the label is a number such as a house price. Common algorithms include linear regression, logistic regression, decision trees, random forests and support vector machines. A model is usually trained on a training set and checked on a separate test set that it has never seen."
+  },
+  {
+    "source": "02_unsupervised_learning.txt",
+    "chunk_id": 0,
+    "text": "Unsupervised Learning\nUnsupervised learning works with data that has no labels. The goal is to find structure on its own. Clustering groups similar items together, and K-Means is the best known clustering algorithm: it picks K centres and assigns every point to the nearest centre. Dimensionality reduction shrinks the number of features while keeping the important information, and PCA (principal component analysis) is a popular method for this."
+  },
+  {
+    "source": "02_unsupervised_learning.txt",
+    "chunk_id": 1,
+    "text": "ping the important information, and PCA (principal component analysis) is a popular method for this. Unsupervised methods are used for customer segmentation, anomaly detection and data exploration."
+  },
+  {
+    "source": "03_neural_networks.txt",
+    "chunk_id": 0,
+    "text": "Neural Networks\nA neural network is built from layers of small units called neurons. Each neuron takes numbers in, multiplies them by weights, adds a bias and passes the result through an activation function such as ReLU or sigmoid. Training uses backpropagation to compute how much each weight contributed to the error, and gradient descent to adjust the weights a little in the direction that reduces the error. The learning rate controls the size of each step."
+  },
+  {
+    "source": "03_neural_networks.txt",
+    "chunk_id": 1,
+    "text": "a little in the direction that reduces the error. The learning rate controls the size of each step. Deep learning refers to networks with many layers. Convolutional neural networks (CNNs) are used for images, and recurrent networks were used for sequences before transformers appeared."
+  },
+  {
+    "source": "04_transformers_and_llms.txt",
+    "chunk_id": 0,
+    "text": "Transformers and Large Language Models\nThe transformer architecture, introduced in the 2017 paper Attention Is All You Need, relies on a mechanism called self-attention. Self-attention lets every word in a sentence look at every other word and decide how much it matters. Large language models (LLMs) such as GPT, Claude and Llama are transformers trained on huge amounts of text to predict the next token."
+  },
+  {
+    "source": "04_transformers_and_llms.txt",
+    "chunk_id": 1,
+    "text": "as GPT, Claude and Llama are transformers trained on huge amounts of text to predict the next token. Because they only know what was in their training data, they can be out of date and may hallucinate, which means producing fluent but false statements. The context window is the maximum amount of text a model can read at one time."
+  },
+  {
+    "source": "05_retrieval_augmented_generation.txt",
+    "chunk_id": 0,
+    "text": "Retrieval-Augmented Generation\nRetrieval-Augmented Generation (RAG) combines a search step with a language model. Documents are split into chunks, converted into embeddings and stored in an index. When a user asks a question, the system retrieves the most relevant chunks and places them in the prompt so the model can answer using that evidence. RAG reduces hallucination, lets a model use private or recent documents without retraining, and makes it possible to cite sources."
+  },
+  {
+    "source": "05_retrieval_augmented_generation.txt",
+    "chunk_id": 1,
+    "text": "s a model use private or recent documents without retraining, and makes it possible to cite sources. Chunk size and overlap matter: chunks that are too small lose context, and chunks that are too large bring in noise. Advanced systems add re-ranking, hybrid search and query rewriting."
+  },
+  {
+    "source": "06_vector_databases.txt",
+    "chunk_id": 0,
+    "text": "Vector Databases and Embeddings\nAn embedding is a list of numbers that represents the meaning of a piece of text, an image or another object. Texts with similar meaning have embeddings that are close together. Similarity is measured with cosine similarity or the dot product. A vector database stores embeddings and finds the nearest ones quickly."
+  },
+  {
+    "source": "06_vector_databases.txt",
+    "chunk_id": 1,
+    "text": "milarity or the dot product. A vector database stores embeddings and finds the nearest ones quickly. Exact search compares the query with every vector, while approximate nearest neighbour methods such as HNSW and IVF are much faster on large collections with a small loss of accuracy. Popular tools include FAISS, Chroma, Pinecone, Weaviate and pgvector."
+  },
+  {
+    "source": "07_keyword_search_bm25.txt",
+    "chunk_id": 0,
+    "text": "Keyword Search and BM25\nKeyword search finds documents that contain the words in the query. BM25 is the standard ranking function. It scores a document higher when it contains the query terms often, but with diminishing returns, and it gives more weight to rare terms through inverse document frequency. It also normalises for document length. BM25 is very good at exact matches such as product codes, error numbers and technical names, but it cannot match different words with the same meaning."
+  },
+  {
+    "source": "07_keyword_search_bm25.txt",
+    "chunk_id": 1,
+    "text": "codes, error numbers and technical names, but it cannot match different words with the same meaning. Many search engines, including Elasticsearch, use BM25 by default."
+  },
+  {
+    "source": "08_model_evaluation.txt",
+    "chunk_id": 0,
+    "text": "Evaluating Machine Learning Models\nAccuracy is the share of predictions that are correct, but it can be misleading when classes are unbalanced. Precision is the share of predicted positives that are truly positive, and recall is the share of actual positives that were found. The F1-score is the harmonic mean of precision and recall. A confusion matrix shows true and false positives and negatives."
+  },
+  {
+    "source": "08_model_evaluation.txt",
+    "chunk_id": 1,
+    "text": "monic mean of precision and recall. A confusion matrix shows true and false positives and negatives. For ranking and search, metrics such as hit rate, recall at k and mean reciprocal rank (MRR) are used. Cross-validation splits the data into several folds to get a more reliable estimate of performance."
+  },
+  {
+    "source": "09_overfitting_and_regularization.txt",
+    "chunk_id": 0,
+    "text": "Overfitting and Regularization\nOverfitting happens when a model learns the training data too closely, including its noise, and then performs badly on new data. Underfitting is the opposite: the model is too simple to capture the pattern. Signs of overfitting are high training accuracy but low test accuracy. Remedies include collecting more data, using a simpler model, early stopping, dropout in neural networks, and regularization."
+  },
+  {
+    "source": "09_overfitting_and_regularization.txt",
+    "chunk_id": 1,
+    "text": "ng more data, using a simpler model, early stopping, dropout in neural networks, and regularization. L1 regularization (lasso) adds the absolute size of the weights to the loss and can push some weights to zero, while L2 regularization (ridge) adds the squared size of the weights and keeps them small."
+  },
+  {
+    "source": "10_mlops.txt",
+    "chunk_id": 0,
+    "text": "MLOps and Deploying Models\nMLOps applies DevOps ideas to machine learning. It covers versioning of data and models, automated training pipelines, testing, deployment and monitoring. After deployment a model can degrade because of data drift, where the input data changes over time, or concept drift, where the relationship between inputs and outputs changes. Monitoring watches prediction quality and input statistics, and triggers retraining when needed."
+  },
+  {
+    "source": "10_mlops.txt",
+    "chunk_id": 1,
+    "text": "es. Monitoring watches prediction quality and input statistics, and triggers retraining when needed. Tools commonly used include MLflow for experiment tracking, Docker for packaging and Kubernetes for scaling."
+  }
+]

@@ -1,0 +1,2 @@
+MLOps and Deploying Models
+MLOps applies DevOps ideas to machine learning. It covers versioning of data and models, automated training pipelines, testing, deployment and monitoring. After deployment a model can degrade because of data drift, where the input data changes over time, or concept drift, where the relationship between inputs and outputs changes. Monitoring watches prediction quality and input statistics, and triggers retraining when needed. Tools commonly used include MLflow for experiment tracking, Docker for packaging and Kubernetes for scaling.

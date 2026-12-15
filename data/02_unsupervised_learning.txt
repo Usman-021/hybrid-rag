@@ -1,0 +1,2 @@
+Unsupervised Learning
+Unsupervised learning works with data that has no labels. The goal is to find structure on its own. Clustering groups similar items together, and K-Means is the best known clustering algorithm: it picks K centres and assigns every point to the nearest centre. Dimensionality reduction shrinks the number of features while keeping the important information, and PCA (principal component analysis) is a popular method for this. Unsupervised methods are used for customer segmentation, anomaly detection and data exploration.
